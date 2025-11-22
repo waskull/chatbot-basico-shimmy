@@ -14,7 +14,7 @@ Luego ir a la carpeta 'chatbot-django', iniciar el entorno virtual 'venv' <code>
 Logearse en Django con el endpoint [http://localhost:8000/api/login/](http://localhost:8000/api/login/) -> Peticion POST
 Y enviar este JSON:
 ```json
-{
+{ghfhdfd
   "username":"admin",
   "password":"1234",
 }
