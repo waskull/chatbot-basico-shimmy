@@ -30,3 +30,10 @@ class Documento(models.Model):
     class Meta:
         verbose_name_plural = "Documentos"
         verbose_name = "Documentos"
+
+class Persona(models.Model):
+    nombre = models.CharField()
+    edad = models.IntegerField()
+    
+    def __str__(self):
+        return self.nombre
